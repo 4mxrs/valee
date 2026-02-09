@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+        body{
+            background:linear-gradient(135deg,#ff758c,#ff7eb3);
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:#fff;
+        }
+        .card{
+            background: rgba(255,255,255,0.15);
+            backdrop-filter:blue(10px);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 400px;
+            width: 90%;
+            text-align: centre;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        h1{
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        p{
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .heart{
+            font-size: 3rem;
+            animation: beat 1s infinite;
+            margin: 15px 0;
+        }
+        @keyframes beat{
+            0%,100%{transform:scale(1);}
+            50%{transform:scale(1.2);}
+        }
+        button:hover{
+            background: #ff4d6d;
+            color: #fff;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="card">
+      <h1>Happy Valentine's Day💕</h1>
+      <div class="heart">💖</div>
+      <p>
+        To someone special,
+        <br>You make my days brighter and my heart happier.
+      </p>
+      <button onclick="showLove">Click for a surprise💌</button>
+      <div class="message" id="LoveMessage">
+        I'm really lucky to have you🌹
+      </div>
+    </div>
+
+    <script>
+        function showLove(){
+            const msg=document.getElementById('loveMessage');
+            msg.style.display='block'
+        }
+    </script>
+</body>
+</html>
